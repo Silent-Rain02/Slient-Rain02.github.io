@@ -15,7 +15,6 @@ name                     : &name "Zirui Liao"
 description              : &description "AI researcher and engineer working on agent self-evolution, long-horizon agents, memory, and evaluation."
 url                      : "https://silent-rain02.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "Silent-Rain02/Silent-Rain02.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
