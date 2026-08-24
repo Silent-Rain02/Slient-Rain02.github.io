@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Zirui Liao"
 title_separator          : "-"
 name                     : &name "Zirui Liao"
-description              : &description "AI researcher and engineer working on agent self-evolution, long-horizon agents, memory, and evaluation."
+description              : &description "AI researcher and engineer working on Agent self-evolution, Agent Memory, and Agentic RL."
 url                      : "https://silent-rain02.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 
@@ -24,7 +24,7 @@ author:
   avatar           : "zirui-liao.jpg"
   name             : "Zirui Liao"
   pronouns         : # example: "she/her"  
-  bio              : "AI researcher & engineer building agents that learn from experience."
+  bio              : "Building agents that turn failure into controlled improvement."
   location         : "Shanghai, China"
   employer         : "Tsinghua University"
   uri              : # URL
@@ -33,7 +33,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    :
+  googlescholar    : "https://scholar.google.com/citations?user=itp9t4oAAAAJ&hl=en"
   impactstory      : # URL
   orcid            :
   semantic         : # URL
@@ -137,8 +137,8 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "social-preview.png"
-og_description           : "Zirui Liao — Agent Self-Evolution, Memory, and Evaluation"
+og_image                 : "social-preview-v2.png"
+og_description           : "Zirui Liao — Agent Self-Evolution, Agent Memory, and Agentic RL"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -147,6 +147,7 @@ social:
   links:
     - "https://github.com/Silent-Rain02"
     - "https://arxiv.org/abs/2510.08958"
+    - "https://scholar.google.com/citations?user=itp9t4oAAAAJ"
 
 
 # Analytics
