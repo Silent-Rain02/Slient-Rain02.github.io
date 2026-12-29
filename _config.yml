@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Zirui Liao"
 title_separator          : "-"
 name                     : &name "Zirui Liao"
-description              : &description "AI researcher and engineer working on Agent self-evolution, Agent Memory, and Agentic RL."
+description              : &description "AI researcher and open-source builder working on agent memory, self-evolution, and agentic reinforcement learning."
 url                      : "https://silent-rain02.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 
@@ -24,8 +24,8 @@ author:
   avatar           : "zirui-liao.jpg"
   name             : "Zirui Liao"
   pronouns         : # example: "she/her"  
-  bio              : "Building agents that turn failure into controlled improvement."
-  location         : "Shanghai, China"
+  bio              : "Long-term agent memory, self-evolution, and agentic RL."
+  location         :
   employer         : "Tsinghua University"
   uri              : # URL
   email            : "liaozr24@gmail.com"
@@ -137,8 +137,8 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "social-preview-v2.png"
-og_description           : "Zirui Liao — Agent Self-Evolution, Agent Memory, and Agentic RL"
+og_image                 : "zirui-liao.jpg"
+og_description           : "Zirui Liao — Research & Open Source"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -146,7 +146,6 @@ social:
   name                   : # If the user or organization name differs from the site's name
   links:
     - "https://github.com/Silent-Rain02"
-    - "https://arxiv.org/abs/2510.08958"
     - "https://scholar.google.com/citations?user=itp9t4oAAAAJ"
 
 
@@ -186,6 +185,7 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - index.md
   - _pages
   - _posts
   - tmp
